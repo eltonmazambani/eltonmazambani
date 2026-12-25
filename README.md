@@ -104,8 +104,7 @@ Completed through Coursera.
 
 ## Connect With Me
 
-I welcome professional connections, collaborative projects and
-career opportunities in finance, banking, business intelligence
-and data analytics.
+I welcome professional connections and opportunities to collaborate
+on projects in finance, business intelligence and data analytics.
 
 [LinkedIn Profile](https://www.linkedin.com/in/elton-mazambani-483863199/)
