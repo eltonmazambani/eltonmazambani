@@ -58,7 +58,7 @@ decision-making.
 
 | Project | Technologies | Focus |
 |---|---|---|
-| Financial Statement Analysis | Power BI, DAX, Excel | Financial performance and ratio analysis |
+| [Financial Statement Analysis](https://github.com/eltonmazambani/financial-statement-analysis) | Power BI, DAX, Excel | Financial performance and ratio analysis |
 | Retail Business Intelligence | PostgreSQL, Tableau, Excel | Sales and inventory analysis |
 | Geographic Data Retrieval | Python, APIs, JSON | Data retrieval and processing |
 | Relational Database Design | MySQL, PostgreSQL | Database normalisation and SQL queries |
